@@ -1,6 +1,6 @@
 # Find-iT.🔍
 
-A campus lost-and-found web app built with **PHP (OOP), a small custom
+A campus lost-and-found web application built with **PHP (OOP), a small custom
 MVC-style framework, and MySQL**. Users can report lost items, report
 found items, search, and view contact details. A dedicated **Admin**
 role can moderate posts and fully manage user accounts (add/edit/delete).
